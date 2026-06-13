@@ -1,0 +1,117 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #060c18;
+  color: #fff;
+  font-family: 'Georgia', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: rgba(255,255,255,0.03); }
+::-webkit-scrollbar-thumb  { background: rgba(255,255,255,0.12); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.22); }
+
+/* Ant Design dark overrides (if used) */
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector,
+.ant-input-number-input {
+  background: rgba(255,255,255,0.05) !important;
+  border-color: rgba(255,255,255,0.12) !important;
+  color: #fff !important;
+}
+
+.ant-table {
+  background: transparent !important;
+  color: rgba(255,255,255,0.75) !important;
+}
+
+.ant-table-thead > tr > th {
+  background: rgba(255,255,255,0.03) !important;
+  color: rgba(255,255,255,0.4) !important;
+  border-color: rgba(255,255,255,0.06) !important;
+  font-size: 11px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.ant-table-tbody > tr > td {
+  border-color: rgba(255,255,255,0.04) !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: rgba(255,255,255,0.03) !important;
+}
+
+.ant-tabs-tab {
+  color: rgba(255,255,255,0.4) !important;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #60a5fa !important;
+}
+
+.ant-tabs-ink-bar {
+  background: #3b82f6 !important;
+}
+
+.ant-modal-content {
+  background: #0d1929 !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+.ant-modal-header {
+  background: transparent !important;
+  border-color: rgba(255,255,255,0.08) !important;
+}
+
+.ant-modal-title {
+  color: #fff !important;
+}
+
+.ant-form-item-label > label {
+  color: rgba(255,255,255,0.6) !important;
+  font-size: 12px !important;
+}
+
+.ant-select-dropdown {
+  background: #0d1929 !important;
+  border: 1px solid rgba(255,255,255,0.12) !important;
+}
+
+.ant-select-item {
+  color: rgba(255,255,255,0.7) !important;
+}
+
+.ant-select-item-option-active,
+.ant-select-item-option-selected {
+  background: rgba(59,130,246,0.15) !important;
+  color: #93c5fd !important;
+}
+
+/* Utility */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
